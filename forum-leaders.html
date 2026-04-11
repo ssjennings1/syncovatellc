@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A 90-Minute Forum Session on Power — Syncovate</title>
+<meta name="description" content="The kind of leadership conversation your members can't have anywhere else. Ninety minutes on power and influence — the part of leadership most leaders already use and rarely talk about. Built for peer forums. 8 to 15 people. No pitch from the front of the room — ever.">
+<meta name="author" content="Dr. Shannon Jennings">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.syncovatellc.com/forum-leaders">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.syncovatellc.com/forum-leaders">
+<meta property="og:title" content="The kind of leadership conversation your members can't have anywhere else.">
+<meta property="og:description" content="Ninety minutes on power and influence, built for peer forums. Power is not a dirty word — and most leadership rooms talk around it anyway. This one doesn't.">
+<meta property="og:site_name" content="Syncovate">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The kind of leadership conversation your members can't have anywhere else.">
+<meta name="twitter:description" content="Ninety minutes on power and influence, built for peer forums. Power is not a dirty word — and most leadership rooms talk around it anyway. This one doesn't.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bronze: #BF8756;
+  --bronze-hover: #A3703E;
+  --bronze-subtle: rgba(196,147,90,0.07);
+  --teal: #56ADBF;
+  --charcoal-deep: #252830;
+  --charcoal: #3D4148;
+  --charcoal-mid: #5C6170;
+  --cream: #FAF8F5;
+  --warm-gray: #F0EDE8;
+  --text: #3A3530;
+  --text-muted: #7A736B;
+  --border: rgba(196,147,90,0.18);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;font-weight:300;color:var(--text);background:var(--cream);overflow-x:hidden;}
+
+/* ── SKIP LINK ── */
+.skip{position:absolute;left:-9999px;top:0;background:var(--charcoal-deep);color:var(--cream);padding:12px 18px;text-decoration:none;font-size:14px;z-index:1001;}
+.skip:focus{left:16px;top:16px;}
+
+/* ── SCROLL PROGRESS ── */
+.scroll-progress{position:fixed;top:0;left:0;height:2px;width:0%;background:linear-gradient(90deg,var(--bronze),var(--teal));z-index:1000;transition:width 0.1s linear;}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;padding:0 2.5rem;display:flex;align-items:center;justify-content:space-between;background:transparent;backdrop-filter:blur(10px);transition:background 0.45s ease,border-color 0.45s ease,box-shadow 0.45s ease,height 0.3s ease;border-bottom:1px solid transparent;}
+nav.scrolled{background:rgba(250,248,245,0.97);border-bottom:1px solid rgba(196,147,90,0.12);box-shadow:0 1px 32px rgba(0,0,0,0.06);height:64px;}
+.nav-wordmark{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(250,248,245,0.9);text-decoration:none;transition:color 0.3s;}
+nav.scrolled .nav-wordmark{color:var(--charcoal-deep);}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;}
+.nav-links a{font-size:0.72rem;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:rgba(250,248,245,0.6);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover{color:var(--bronze-hover);}
+nav.scrolled .nav-links a{color:var(--text-muted);}
+nav.scrolled .nav-links a:hover{color:var(--bronze);}
+.nav-pill{font-size:0.72rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--charcoal-deep)!important;background:var(--bronze);padding:0.6rem 1.4rem;text-decoration:none;transition:background 0.2s,transform 0.2s;}
+.nav-pill:hover{background:var(--bronze-hover);transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none;z-index:201;}
+.hamburger span{display:block;width:22px;height:2px;background:rgba(250,248,245,0.8);transition:transform 0.3s,opacity 0.3s,background 0.3s;}
+nav.scrolled .hamburger span{background:var(--charcoal-deep);}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--charcoal-deep);z-index:199;flex-direction:column;justify-content:center;align-items:center;gap:2rem;opacity:0;transition:opacity 0.3s;}
+.mobile-menu.open{display:flex;opacity:1;}
+.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:rgba(250,248,245,0.7);text-decoration:none;transition:color 0.2s;}
+.mobile-menu a:hover{color:var(--bronze-hover);}
+.mobile-menu .mobile-cta{font-family:'DM Sans',sans-serif;font-size:0.8rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--charcoal-deep);background:var(--bronze);padding:1rem 2rem;margin-top:1rem;}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.9s cubic-bezier(0.16,1,0.3,1),transform 0.9s cubic-bezier(0.16,1,0.3,1);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:none;}}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:var(--charcoal-deep);display:flex;flex-direction:column;justify-content:center;padding:9rem 6rem 6rem;position:relative;overflow:hidden;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(196,147,90,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(196,147,90,0.03) 1px,transparent 1px);background-size:80px 80px;pointer-events:none;}
+.hero-glow{position:absolute;top:10%;right:5%;width:600px;height:600px;background:radial-gradient(circle,rgba(196,147,90,0.06) 0%,transparent 65%);pointer-events:none;}
+.hero-eyebrow{font-size:0.65rem;font-weight:500;letter-spacing:0.28em;text-transform:uppercase;color:var(--bronze);margin-bottom:2.5rem;opacity:0;animation:fadeUp 0.7s ease 0.2s forwards;position:relative;}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(52px,7vw,96px);line-height:0.96;color:#FDFCFA;max-width:820px;margin-bottom:2.5rem;opacity:0;animation:fadeUp 0.8s ease 0.35s forwards;position:relative;}
+.hero h1 em{font-style:italic;color:var(--bronze);}
+.session-card{position:relative;max-width:560px;margin-bottom:3rem;padding:1.5rem 0 1.5rem 1.75rem;border-left:2px solid var(--bronze);opacity:0;animation:fadeUp 0.8s ease 0.5s forwards;}
+.session-label{font-size:0.62rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--bronze);display:block;margin-bottom:0.6rem;}
+.session-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:1.5rem;line-height:1.3;color:rgba(253,252,250,0.92);margin-bottom:0.4rem;}
+.session-tagline{font-size:0.85rem;font-weight:300;color:rgba(253,252,250,0.45);line-height:1.6;}
+.hero-sub{font-size:clamp(0.95rem,1.4vw,1.1rem);font-weight:300;line-height:1.85;color:rgba(253,252,250,0.5);max-width:560px;margin-bottom:3rem;opacity:0;animation:fadeUp 0.8s ease 0.6s forwards;position:relative;}
+.hero-ctas{display:flex;align-items:center;gap:1.75rem;flex-wrap:wrap;opacity:0;animation:fadeUp 0.8s ease 0.75s forwards;position:relative;}
+.btn-bronze{display:inline-block;font-size:11.5px;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:var(--charcoal-deep);background:var(--bronze);padding:16px 36px;text-decoration:none;transition:all 0.2s;box-shadow:0 2px 16px rgba(196,147,90,0.2);}
+.btn-bronze:hover{background:var(--bronze-hover);transform:translateY(-2px);box-shadow:0 6px 28px rgba(196,147,90,0.3);}
+.btn-text{font-size:0.85rem;font-weight:300;color:rgba(253,252,250,0.4);text-decoration:none;border-bottom:1px solid rgba(253,252,250,0.15);padding-bottom:1px;transition:color 0.2s,border-color 0.2s;}
+.btn-text:hover{color:var(--bronze);border-color:var(--bronze);}
+.hero-line{position:absolute;bottom:0;left:0;width:33%;height:1px;background:linear-gradient(90deg,var(--bronze),transparent);}
+
+/* ── PROOF STRIP ── */
+.proof{background:var(--charcoal);border-bottom:1px solid rgba(196,147,90,0.1);padding:1.75rem 6rem;overflow:hidden;}
+.proof-inner{display:flex;align-items:center;gap:0;white-space:nowrap;justify-content:center;flex-wrap:wrap;}
+.proof-item{font-size:0.65rem;font-weight:400;letter-spacing:0.18em;text-transform:uppercase;color:rgba(253,252,250,0.4);padding:0 2.5rem;border-right:1px solid rgba(196,147,90,0.12);}
+.proof-item:last-child{border-right:none;}
+
+/* ── INTRO (What happens in the room) ── */
+.intro{padding:8rem 6rem;background:var(--cream);}
+.intro-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8rem;align-items:start;}
+.intro-eyebrow{font-size:0.62rem;font-weight:500;letter-spacing:0.26em;text-transform:uppercase;color:var(--bronze);display:block;margin-bottom:1.5rem;}
+.intro-left h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,3.5vw,2.8rem);line-height:1.15;color:var(--charcoal);margin-bottom:2.5rem;}
+.intro-left h2 em{font-style:italic;color:var(--bronze);}
+.intro-p{font-size:0.95rem;line-height:1.9;color:var(--text-muted);margin-bottom:1.25rem;}
+.intro-p strong{color:var(--text);font-weight:500;}
+.intro-right{padding-top:0.5rem;}
+.intro-callout{padding:2.5rem;background:var(--charcoal-deep);border-left:3px solid var(--bronze);}
+.intro-callout p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;line-height:1.55;color:rgba(253,252,250,0.82);}
+
+/* ── THREE CARDS (What they walk out with) ── */
+.cards{padding:0 6rem 8rem;background:var(--cream);}
+.cards-header{max-width:1100px;margin:0 auto 3rem;}
+.cards-header .intro-eyebrow{margin-bottom:1rem;}
+.cards-header h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,3.5vw,2.8rem);line-height:1.15;color:var(--charcoal);max-width:24ch;}
+.cards-header h2 em{font-style:italic;color:var(--bronze);}
+.cards-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
+.card{background:var(--warm-gray);padding:3rem 2.5rem;display:block;border-top:2px solid transparent;transition:border-color 0.25s,background 0.25s;}
+.card:hover{border-color:var(--bronze);background:#fff;}
+.card-label{font-size:0.62rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--bronze);display:block;margin-bottom:1.25rem;}
+.card-h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--charcoal);margin-bottom:1rem;line-height:1.15;}
+.card-body{font-size:0.88rem;line-height:1.8;color:var(--text-muted);}
+.cards-kicker{max-width:1100px;margin:3rem auto 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;color:var(--charcoal);text-align:center;}
+
+/* ── DR. J NOTE ── */
+.note-section{padding:8rem 6rem;background:var(--charcoal-deep);position:relative;}
+.note-section::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:1px;height:60px;background:var(--bronze);opacity:0.3;}
+.note-inner{max-width:760px;margin:0 auto;text-align:center;}
+.note-eyebrow{font-size:0.62rem;font-weight:500;letter-spacing:0.26em;text-transform:uppercase;color:var(--bronze);display:block;margin-bottom:2rem;}
+.note-h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.2;color:rgba(253,252,250,0.92);margin-bottom:2.5rem;}
+.note-h2 em{font-style:italic;color:var(--bronze);}
+.note-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.35rem;line-height:1.65;color:rgba(253,252,250,0.72);margin-bottom:2rem;}
+.note-sig{font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:400;letter-spacing:0.22em;text-transform:uppercase;color:var(--bronze);font-style:normal;}
+
+/* ── FAQ ── */
+.faq{padding:8rem 6rem;background:var(--warm-gray);}
+.faq-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:6rem;align-items:start;}
+.faq-left h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,3.5vw,2.6rem);line-height:1.15;color:var(--charcoal);}
+.faq-left h2 em{font-style:italic;color:var(--bronze);}
+.faq-list{list-style:none;}
+.faq-item{padding:1.75rem 0;border-bottom:1px solid var(--border);}
+.faq-item:first-child{padding-top:0;}
+.faq-item:last-child{border-bottom:none;}
+.faq-q{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.35rem;color:var(--charcoal);margin-bottom:0.6rem;line-height:1.3;}
+.faq-a{font-size:0.92rem;line-height:1.85;color:var(--text-muted);}
+
+/* ── CLOSING CTA ── */
+.closing{padding:8rem 6rem;background:var(--charcoal-deep);text-align:center;position:relative;overflow:hidden;}
+.closing::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:1px;height:60px;background:var(--bronze);opacity:0.3;}
+.closing h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2.2rem,4vw,3.2rem);line-height:1.15;color:#FDFCFA;max-width:600px;margin:0 auto 1.5rem;}
+.closing h2 em{font-style:italic;color:var(--bronze);}
+.closing-body{font-size:0.95rem;line-height:1.85;color:rgba(253,252,250,0.4);max-width:520px;margin:0 auto 3rem;}
+.closing-btns{display:flex;justify-content:center;gap:1.25rem;flex-wrap:wrap;}
+
+/* ── FOOTER ── */
+footer{background:#14161A;padding:5rem 3rem 2.5rem;border-top:1px solid rgba(196,147,90,0.08);}
+.footer-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:4rem;margin-bottom:4rem;}
+.footer-brand{display:flex;flex-direction:column;gap:20px;}
+.footer-wordmark{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(250,248,245,0.7);}
+.footer-tagline{font-family:'DM Sans',sans-serif;font-weight:300;font-size:0.85rem;line-height:1.75;color:rgba(250,248,245,0.3);max-width:280px;}
+.footer-col h4{font-size:0.62rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(250,248,245,0.35);margin-bottom:1.25rem;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
+.footer-links a{font-size:0.85rem;color:rgba(250,248,245,0.4);text-decoration:none;transition:color 0.2s;}
+.footer-links a:hover{color:var(--bronze);}
+.footer-bottom{max-width:1100px;margin:0 auto;padding-top:2rem;border-top:1px solid rgba(250,248,245,0.06);display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;}
+.footer-copy{font-size:0.72rem;color:rgba(250,248,245,0.2);letter-spacing:0.05em;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  nav{padding:0 1.25rem;height:60px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .hero,.intro,.cards,.note-section,.faq,.closing{padding-left:1.75rem;padding-right:1.75rem;}
+  .proof{padding-left:1.75rem;padding-right:1.75rem;}
+  .hero{padding-top:7rem;padding-bottom:5rem;}
+  .hero h1{font-size:clamp(38px,8vw,64px);}
+}
+@media(max-width:900px){
+  .intro-inner,.faq-inner{grid-template-columns:1fr;gap:3.5rem;}
+  .cards-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:36px;}
+  footer{padding:48px 28px 32px;}
+  .footer-bottom{flex-direction:column;gap:8px;text-align:center;}
+  .proof-inner{flex-direction:column;align-items:flex-start;gap:0.75rem;}
+  .proof-item{border-right:none;padding:0.25rem 0;}
+  .intro,.cards,.note-section,.faq,.closing{padding-top:5rem;padding-bottom:5rem;}
+}
+
+/* ── ACCESSIBILITY ── */
+a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .reveal{transition:none;opacity:1;transform:none;}
+  .hero-eyebrow,.hero h1,.session-card,.hero-sub,.hero-ctas{animation:none;opacity:1;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress"></div>
+
+<nav aria-label="Primary">
+  <a href="/index" class="nav-wordmark">Syncovate</a>
+  <ul class="nav-links">
+    <li><a href="/organizational-diagnostic">Organizational Diagnostics</a></li>
+    <li><a href="/coaching-and-advising">Coaching &amp; Advising</a></li>
+    <li><a href="/speaking--facilitation">Speaking &amp; Facilitation</a></li>
+    <li><a href="/about-dr-j">About Dr. J</a></li>
+    <li><a href="https://link.syncovatellc.com/widget/bookings/conversation-1" class="nav-pill" target="_blank" rel="noopener">Book a Call</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu">
+  <a href="/organizational-diagnostic">Organizational Diagnostics</a>
+  <a href="/coaching-and-advising">Coaching &amp; Advising</a>
+  <a href="/speaking--facilitation">Speaking &amp; Facilitation</a>
+  <a href="/about-dr-j">About Dr. J</a>
+  <a href="https://link.syncovatellc.com/widget/bookings/conversation-1" class="mobile-cta" target="_blank" rel="noopener">Book a Call</a>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <span class="hero-eyebrow">For Forum Leaders</span>
+  <h1>The kind of leadership<br>conversation your members<br><em>can't have anywhere else.</em></h1>
+  <div class="session-card">
+    <span class="session-label">The Session</span>
+    <p class="session-title">Your Go-To Power Move</p>
+    <p class="session-tagline">(And Why It Might Not Be Enough Anymore)</p>
+  </div>
+  <p class="hero-sub">Ninety minutes on power and influence — already running underneath every case your forum brings to the table. The underperformer no one will confront. The vendor it's time to fire. The successor who needs room to grow into the seat. Power is in all of it, and it almost never gets named — because there's no shared framework or language for it the way there is for every other leadership dynamic. 8 to 15 people.</p>
+  <div class="hero-ctas">
+    <a href="https://link.syncovatellc.com/widget/bookings/conversation-1" class="btn-bronze" target="_blank" rel="noopener">Book a 25-Minute Call →</a>
+    <a href="#what-happens" class="btn-text">See what happens in the room</a>
+  </div>
+  <div class="hero-line"></div>
+</section>
+
+<!-- PROOF STRIP -->
+<div class="proof">
+  <div class="proof-inner">
+    <span class="proof-item">90 Minutes</span>
+    <span class="proof-item">8 to 15 People</span>
+    <span class="proof-item">No Slides</span>
+    <span class="proof-item">No Pitch — Ever</span>
+    <span class="proof-item">The Real Conversation</span>
+  </div>
+</div>
+
+<!-- WHAT HAPPENS IN THE ROOM -->
+<section class="intro" id="what-happens">
+  <div class="intro-inner">
+    <div class="intro-left">
+      <span class="intro-eyebrow reveal">What Happens in the Room</span>
+      <h2 class="reveal">Power is not a<em> dirty word.</em></h2>
+      <p class="intro-p reveal">I teach a little, they do a little. We move through where their power came from, how they use it now, and where the next move is. They write, they talk to each other, they report back.</p>
+      <p class="intro-p reveal">It's a new session. What keeps happening: someone uncovers the why underneath a pattern they've been living inside for years — and the aha ripples. The rest of the room starts hearing their own version of it.</p>
+      <p class="intro-p reveal"><strong>The room does the work. I hold the structure.</strong></p>
+    </div>
+    <div class="intro-right">
+      <div class="intro-callout reveal">
+        <p>"Most leadership rooms talk around power. This one walks straight at it. The relief when people finally have words for what they've been doing all along — that's the work."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT THEY WALK OUT WITH -->
+<div class="cards">
+  <div class="cards-header">
+    <span class="intro-eyebrow reveal">What They Leave With</span>
+    <h2 class="reveal">Three things they<em> can't get back home.</em></h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card reveal">
+      <span class="card-label">Recognition</span>
+      <h3 class="card-h3">The Moves They Already Make</h3>
+      <p class="card-body">Most leaders use power constantly and have never had words for it. An hour in, your people are recognizing patterns they've run for years — the ones they default to, and the ones they quietly avoid.</p>
+    </div>
+    <div class="card reveal">
+      <span class="card-label">Language</span>
+      <h3 class="card-h3">Words for Something Slippery</h3>
+      <p class="card-body">Power is the conversation most rooms talk around, not about. Your people leave with vocabulary that holds — language they can use the next time it shows up in a board meeting, a partnership, a hire.</p>
+    </div>
+    <div class="card reveal">
+      <span class="card-label">Your Power Story</span>
+      <h3 class="card-h3">Five Panels, Their Own Hand</h3>
+      <p class="card-body">A five-panel artifact each person builds themselves, handwritten on paper. Not a handout. Not a slide deck to forget. Something they made — and something they'll still be looking at six months from now.</p>
+    </div>
+  </div>
+</div>
+
+<!-- A NOTE FROM DR. J -->
+<section class="note-section">
+  <div class="note-inner">
+    <span class="note-eyebrow reveal">A Note From Dr. J</span>
+    <h2 class="note-h2 reveal">Bringing this to forum leaders<em> first.</em></h2>
+    <p class="note-body reveal">"You know me. You know how I work. This is the newest thing I've built, and I'm bringing it to forum leaders first because you're the rooms I trust before I know exactly how it'll land. If your group would get something from 90 minutes on power — the real conversation, not the corporate one — let's get it on the calendar."</p>
+    <span class="note-sig reveal">— Dr. J</span>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="faq-inner">
+    <div class="faq-left">
+      <span class="intro-eyebrow reveal">A Few Questions</span>
+      <h2 class="reveal">Quick answers,<em> the rest by phone.</em></h2>
+    </div>
+    <ul class="faq-list">
+      <li class="faq-item reveal">
+        <p class="faq-q">Can you customize for my group?</p>
+        <p class="faq-a">Yes. We'll talk through it on the call.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">What do we need to provide?</p>
+        <p class="faq-a">A room and your members. I bring everything else.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">In-person or virtual?</p>
+        <p class="faq-a">In-person preferred — the room does the work. Virtual is available when travel doesn't fit.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">What does it cost?</p>
+        <p class="faq-a">Depends on group size, location, and customization. We'll talk numbers on the call.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">Do you have a version for women's forums?</p>
+        <p class="faq-a">Yes — there's a WPO variant with additional content on gender dynamics in leadership.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">Will this feel like a workshop on power and politics?</p>
+        <p class="faq-a">No. It starts inside each person's own head — the mental models they already carry about power, how they actually use it, where they stop short. From there, the group works outward from self-as-leader to practical tools your people can use the next day.</p>
+      </li>
+      <li class="faq-item reveal">
+        <p class="faq-q">What if my members don't like touchy-feely stuff?</p>
+        <p class="faq-a">Excellent. This isn't a trust fall or a navel-gazing exercise — it's a structured walk built on Dr. J's synthesis across several fields: human behavior, learning science, systems thinking, and business dynamics.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<section class="closing">
+  <h2 class="reveal">Let's find<br><em>a date.</em></h2>
+  <p class="closing-body reveal">Twenty-five minutes. By the end of the call, we'll decide together what happens next — a date on the calendar, more conversation, or a clean no. No follow-up pressure either way.</p>
+  <div class="closing-btns reveal">
+    <a href="https://link.syncovatellc.com/widget/bookings/conversation-1" class="btn-bronze" target="_blank" rel="noopener">Book a 25-Minute Call →</a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="footer-wordmark">Syncovate</span>
+      <p class="footer-tagline">Organizational advisory for founders and leaders of privately held, growing companies.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Work</h4>
+      <ul class="footer-links">
+        <li><a href="/organizational-diagnostic">Organizational Diagnostics</a></li>
+        <li><a href="/coaching-and-advising">Coaching &amp; Advising</a></li>
+        <li><a href="/speaking--facilitation">Speaking &amp; Facilitation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul class="footer-links">
+        <li><a href="/about-dr-j">About Dr. J</a></li>
+        <li><a href="https://www.linkedin.com/in/shannonsjennings/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:Shannon@SyncovateLLC.com">Shannon@SyncovateLLC.com</a></li>
+        <li><a href="https://link.syncovatellc.com/widget/bookings/conversation-1" target="_blank" rel="noopener">Book a Call</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© <span id="year">2026</span> Syncovate LLC · Niles, Michigan</span>
+    <span class="footer-copy">Business Psychology × Systems Architecture</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var prog = document.querySelector('.scroll-progress');
+  var nav = document.querySelector('nav');
+  var ham = document.querySelector('.hamburger');
+  var mob = document.querySelector('.mobile-menu');
+  var yr = document.getElementById('year');
+  if(yr) yr.textContent = new Date().getFullYear();
+
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if(prog && h > 0) prog.style.width = (window.scrollY/h*100)+'%';
+    if(nav) nav.classList.toggle('scrolled', window.scrollY > 60);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  if(ham && mob){
+    ham.addEventListener('click', function(){
+      var open = ham.classList.toggle('open');
+      ham.setAttribute('aria-expanded', open);
+      mob.classList.toggle('open');
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    mob.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        ham.classList.remove('open');
+        mob.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ ham.classList.remove('open'); mob.classList.remove('open'); document.body.style.overflow = ''; }
+    });
+  }
+
+  var els = document.querySelectorAll('.reveal');
+  function showAll(){ els.forEach(function(el){ el.classList.add('visible'); }); }
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, {threshold:0, rootMargin:'0px'});
+    els.forEach(function(el){ obs.observe(el); });
+    setTimeout(function(){
+      var hidden = document.querySelectorAll('.reveal:not(.visible)');
+      if(hidden.length) showAll();
+    }, 1500);
+  } else { showAll(); }
+})();
+</script>
+</body>
+</html>
